@@ -27,16 +27,18 @@ partial r** (what random matrices give; $a = k/2$), **flat R** and **flat R-squa
 (the total held fixed, so each partial correlation narrows as $k$ grows). The
 fourth is **independent flat partial r**.
 
-## Three repositories
+## Three repositories, and where each stands
 
-| Folder | Repository | What it holds |
+| Repository | What it holds | Status |
 |---|---|---|
-| `flatcor/` | [**flatcor**](https://github.com/dm-k1/flatcor) | the R package |
-| `flatcor-simulation-studies/` | [**flatcor-simulation-studies**](https://github.com/dm-k1/flatcor-simulation-studies) | the validation: six studies of whether each prior works correctly within the Bayesian framework |
-| `flatcor-paper/` | [**flatcor-paper**](https://github.com/dm-k1/flatcor-paper) | the argument and the paper: the introduction, the four priors and their derivations, the relation to other priors, the reading list, the motivating simulation |
+| [**flatcor**](https://github.com/dm-k1/flatcor) | the R package | version 2, usable |
+| [**flatcor-simulation-studies**](https://github.com/dm-k1/flatcor-simulation-studies) | project 1, the validation: six studies of whether each prior works correctly within the Bayesian framework | full run on version 2 done |
+| | project 2, the prior comparison: how the priors differ in the decisions they lead to | first stage built, not run yet |
+| [**flatcor-paper**](https://github.com/dm-k1/flatcor-paper) | the argument for the priors, their derivations, and how they relate to priors already in use | argument and derivations written; the paper itself not started |
 
-`flatcor` (package) -> `flatcor-simulation-studies` (runs the studies with the
-package) -> `flatcor-paper` (the paper; cites the studies).
+New here? Start with
+[why a choice of prior is needed](https://github.com/dm-k1/flatcor-paper/blob/main/docs/1_why_a_choice.md),
+or with the [package](https://github.com/dm-k1/flatcor) if you want to use it.
 
 ## Open questions
 
@@ -44,36 +46,27 @@ package) -> `flatcor-paper` (the paper; cites the studies).
   with the number of predictors in published regressions. Joint flat partial r
   predicts a median $R^2$ of .76 with 5 predictors; flat R predicts .25 and
   flat R-squared .50 at any size.
-- **How the priors behave in use**, a later study: how often the test of a
+- **How the priors behave in use** (project 2 of the simulation studies): how often the test of a
   term finds an effect, confirms a null or stays undecided as $k$ and $n$
   change, and how well the estimates do.
 - **Benchmarks in variable selection** against the robust, hyper-g/n and
   intrinsic priors (BAS package), and a reanalysis of real data.
 
-## Workspace
+## Working with this repository
 
-This repository is a workspace: each part lives in its own repository and is
-included as a git submodule, pinned to a specific commit. It holds this
-overview and the pins, nothing else.
-
-Clone with the submodules:
+Each part is its own repository, included here as a git submodule pinned to one
+commit. Clone everything at once with:
 
 ```bash
 git clone --recurse-submodules https://github.com/dm-k1/Objective-bayes
 ```
 
-Already cloned without submodules:
+`git submodule update --remote` moves the parts to their latest `main`.
 
-```bash
-git submodule update --init --recursive
-```
+## Citing and license
 
-Move the pins to the latest commit of each tracked branch (all `main`), then
-commit the new pins:
-
-```bash
-git submodule update --remote
-```
+Cite this work with the entry in [`CITATION.cff`](CITATION.cff) (GitHub: "Cite
+this repository"). MIT license, see [`LICENSE.md`](LICENSE.md).
 
 ## Author
 
