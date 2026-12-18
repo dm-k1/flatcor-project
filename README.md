@@ -32,7 +32,7 @@ fourth is **independent flat partial r**.
 | Repository | What it holds | Status |
 |---|---|---|
 | [**flatcor**](https://github.com/dm-k1/flatcor) | the R package | version 2, usable |
-| [**flatcor-simulation-studies**](https://github.com/dm-k1/flatcor-simulation-studies) | project 1, the validation: six studies of whether each prior works correctly within the Bayesian framework | full run on version 2 done |
+| [**flatcor-simulation-studies**](https://github.com/dm-k1/flatcor-simulation-studies) | project 1, the validation: six studies of whether each prior works correctly within the Bayesian framework | full run done for three priors; independent flat partial r waits for the next one |
 | | project 2, the prior comparison: how the priors differ in the decisions they lead to | first stage built, not run yet |
 | [**flatcor-paper**](https://github.com/dm-k1/flatcor-paper) | the argument for the priors, their derivations, and how they relate to priors already in use | argument and derivations written; the paper itself not started |
 
