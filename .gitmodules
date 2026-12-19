@@ -6,7 +6,3 @@
 	path = flatcor-simulation-studies
 	url = https://github.com/dm-k1/flatcor-simulation-studies.git
 	branch = main
-[submodule "flatcor-paper"]
-	path = flatcor-paper
-	url = https://github.com/dm-k1/flatcor-paper.git
-	branch = main

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "Objective-bayes: what a default prior should keep flat"
-abstract: "Overview of the flatcor project: an R package for objective Bayes factors in linear regression, its simulation studies and the paper behind it."
+title: "Objective-bayes"
+abstract: "Overview of the flatcor project: an R package for objective Bayes factors in linear regression, and its simulation studies."
 authors:
   - family-names: Kloppenburg
     given-names: D.M.
