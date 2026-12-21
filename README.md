@@ -1,4 +1,4 @@
-# Objective-bayes
+# flatcor-project
 
 Objective Bayes factors and estimation for linear regression, with default
 priors that extend Jeffreys' flat correlation to several predictors.
@@ -22,7 +22,7 @@ A paper is in preparation.
 Both repositories are included here as git submodules:
 
 ```bash
-git clone --recurse-submodules https://github.com/dm-k1/Objective-bayes
+git clone --recurse-submodules https://github.com/dm-k1/flatcor-project
 ```
 
 ## Citing and license
